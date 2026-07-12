@@ -139,7 +139,7 @@ dotnet ef database update
 
 ```text
 Email: aseelalnaami1@gmail.com
-Password: 12345
+Password: 711
 ```
 
 The Admin can create a Customer account from the Customer Management page.
